@@ -12,7 +12,7 @@ class AplicacionGUI:
         self.scanner = Scanner()
         self.pda = ReconocedorPDA()
 
-        self.palabras_clave = ['si', 'finsi', 'mientras', 'finmientras', 'hacer', 'finhacer']
+        self.palabras_clave = ['si', 'sino', 'finsi', 'mientras', 'finmientras', 'hacer', 'finhacer']
 
         self.root.columnconfigure(0, weight=1) 
         self.root.columnconfigure(1, weight=1)
